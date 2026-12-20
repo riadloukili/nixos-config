@@ -347,6 +347,7 @@ in
         init.defaultBranch = "main";
         pull.rebase = true;
         push.autoSetupRemote = true;
+        pager.log = false;
       };
     };
 
