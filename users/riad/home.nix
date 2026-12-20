@@ -201,6 +201,7 @@ in
         mermaid-cli
         awscli2
         azure-cli
+        openshift # oc
         powershell # pwsh
         openfortivpn # needs root for the tun device: sudo openfortivpn
         llm-agents.claude-code
