@@ -358,10 +358,7 @@ in
       enableZshIntegration = false; # atuin owns Ctrl-R; fzf stays available as a command
     };
     zoxide.enable = true;
-    atuin = {
-      enable = true;
-      flags = [ "--disable-up-arrow" ];
-    };
+    atuin.enable = true;
   };
 
   # btop in Catppuccin Macchiato, taken from the packaged catppuccin, which
