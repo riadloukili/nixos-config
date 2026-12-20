@@ -205,6 +205,7 @@ in
         openfortivpn # needs root for the tun device: sudo openfortivpn
         llm-agents.claude-code
         llm-agents.codex
+        bubblewrap
         llm-agents.ccusage
       ]
       ++ lib.optionals desktop [
