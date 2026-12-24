@@ -245,6 +245,7 @@ in
         })
         firefox
         blender
+        llm-agents.claude-desktop
         volume-step
         # Browser integration needs a native messaging manifest per browser.
         # KeePassXC writes those itself when you tick a browser under
